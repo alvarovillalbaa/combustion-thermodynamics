@@ -1,0 +1,10 @@
+{
+  "id": "ME-10",
+  "version": "1.0",
+  "evidence": "synthetic computational pilot",
+  "question": "Do ideal constant-heat-capacity compression choices survive temperature-dependent heat capacity?",
+  "design": "Screen air-standard Otto cycle compression ratios against a peak-temperature and pressure screen over heat inputs and inlet conditions. Hold out new combinations and a linear temperature-dependent heat capacity. Check the constant-property formula, first law and entropy residuals.",
+  "primary_metric": "Thermal efficiency and screen violations under each held-out assumption.",
+  "reference": "https://www.cantera.org/stable/examples/python/reactors/ic_engine.html",
+  "scope": "Author-specified scenarios and parameters. Deterministic stress tests, no probabilistic or physical inference. Holdouts are design-excluded cases in the same codebase, not blinded external replications."
+}
